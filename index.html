@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang='pt-br'>
+
+<head>
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>🌧️Sistema_clima🌧️</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel='stylesheet' href='./CSS/style.css'>
+</head>
+
+<body class="bg-light">
+    <div class="container py-5">
+        <div class="row justify-content-center">
+            <div class="col-md-6">
+
+                <div class="card shadow-sm">
+                    <div class="card-body text-center">
+                        <h1 class="card-title mb-4">Previsão do tempo</h1>
+
+                        <div class="input-group mb-3">
+                            <input type="text" id="cidade" class="form-control"
+                                placeholder="🌃Digite o nome de dua cidade🌇 ">
+                            <button class="btn btn-primary" id="buscar">Buscar🔎</button>
+                        </div>
+
+                        <div class="mt-4" id="resultado">
+                            <div id="card-clima" class="p-3 border rounded bg-white d-none">
+                                <h2 class="display-6" id="nome-cidade">cidade</h2>
+                                <p class="h1 fw-bold text-primary"><span id="temp">--</span>°C</p>
+                                <p class="text-capitalize text-muted" id="descricao">Descrição</p>
+
+                                <div class="d-flex justify-content-around mt-3">
+                                    <span> 💧 Umidade: <span id="umidade">--</span></span>
+                                    <span> 🌬️ Vento: <span id="vento">--</span></span>
+                                </div>
+                            </div>
+
+                            <p class="text-muted">Busque uma cidade para ver os resultados</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./JS/app.js"></script>
+</body>
+
+</html>
